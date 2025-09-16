@@ -58,6 +58,3 @@ Years: 10
 └──────────┴──────┴──────────────────┴──────┴──────────────┘
 ```
 
-## Author
-GitHub: [Abdul-cm](https://github.com/Abdul-cm)
-Email: samwra34@gmail.com
